@@ -79,4 +79,4 @@ npm run test:browser
 
 GitHub ActionsはPRでテスト/ビルド/Chromium操作検証を実行し、mainの検証成功後にGitHub Pagesへ配信します。
 
-MIT。元OceanLabとThree.jsなどの出典は[THIRD_PARTY.md](THIRD_PARTY.md)。
+[MITNC-1.1](LICENSE)。元OceanLab（MIT、`OceanLab/` に保持）とThree.jsなどの出典は[THIRD_PARTY.md](THIRD_PARTY.md)。
